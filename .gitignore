@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.vercel/
+.env*
+!.env.example
+scripts/channel-cache.html
+scripts/videos.json
+scripts/category-candidates.json
+scripts/candidates-*.json
+test-results/
+playwright-report/
+*.tsbuildinfo
+next-env.d.ts
+
+.vercel
+.env*
