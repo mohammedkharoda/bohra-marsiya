@@ -58,6 +58,18 @@ test("persistent iframe, queue auto-next, controls and reordering", async ({
     .getByRole("button", { name: "Play all Marsiya", exact: true })
     .click();
   await expect(page.locator(".youtube-frame iframe")).toHaveCount(1);
+  await expect(page.locator(".video-dock")).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Expand video" })).toHaveCount(
+    0,
+  );
+  await expect(
+    page.getByRole("link", { name: "Open original recording", exact: true }),
+  ).toBeVisible();
+  expect(
+    await page
+      .locator(".youtube-frame iframe")
+      .evaluate((el) => el.getBoundingClientRect().right < 0),
+  ).toBe(true);
   await expect(
     page.getByRole("button", { name: "Pause", exact: true }),
   ).toBeVisible();

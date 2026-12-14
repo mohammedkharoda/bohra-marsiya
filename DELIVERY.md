@@ -31,3 +31,8 @@
 - Desktop and 390px mobile screenshots inspected; no horizontal overflow in tested mobile pages. Physical-device tests remain pending.
 - Source repository: https://github.com/mohammedkharoda/bohra-marsiya
 - Production deployment: https://bohra-marsiya.vercel.app (Vercel status: Ready).
+
+## Audio interface update
+
+- Removed the floating video dock and expand/minimize controls. The bottom player is the only visible playback interface.
+- Retained the YouTube engine off screen, queue auto-next and original source credits/links. This changes the interface; YouTube still streams its original media, not a standalone MP3.

@@ -1023,42 +1023,34 @@ button svg {
   border-radius: 8px;
   padding: 1px 4px;
 }
-.video-dock {
+.youtube-audio-engine {
   position: fixed;
-  bottom: 101px;
-  right: 18px;
+  left: -10000px;
+  top: 0;
   width: 356px;
-  z-index: 50;
-  box-shadow: 0 10px 35px #0003;
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 7px;
+  height: 200px;
   overflow: hidden;
+  pointer-events: none;
 }
-.video-dock.expanded {
-  width: min(560px, calc(100vw - 30px));
-}
-.video-heading {
-  height: 28px;
+.current-meta {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: 0 9px;
-  font-size: 7px;
-  letter-spacing: 1.2px;
+  gap: 10px;
+}
+.current-source {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   color: var(--muted);
 }
-.video-heading .icon-button {
-  height: 25px;
-  width: 25px;
+.current-source:hover {
+  color: var(--green);
+  text-decoration: underline;
 }
 .youtube-frame {
   width: 100%;
   height: 200px;
   background: #111;
-}
-.expanded .youtube-frame {
-  height: 315px;
 }
 .youtube-frame iframe {
   width: 100%;
@@ -1066,20 +1058,11 @@ button svg {
   border: 0;
   display: block;
 }
-.video-credit {
-  font-size: 7px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  padding: 7px 9px;
-  color: var(--muted);
-}
 .player-error {
   position: fixed;
   bottom: 100px;
   left: 250px;
-  right: 390px;
+  right: 18px;
   z-index: 65;
   background: var(--panel);
   border: 1px solid #b9a06c;
@@ -1887,7 +1870,7 @@ button svg {
   .player-error {
     left: 200px;
     right: 18px;
-    bottom: 360px;
+    bottom: 100px;
   }
   .item-cover {
     width: 130px;
@@ -2251,31 +2234,13 @@ button svg {
   .player-tools {
     display: none;
   }
-  .video-dock {
-    bottom: 114px;
-    right: 10px;
-    width: 250px;
-  }
   .youtube-frame {
     height: 200px;
-  }
-  .video-dock.expanded {
-    width: calc(100vw - 20px);
-  }
-  .expanded .youtube-frame {
-    height: max(200px, calc((100vw - 20px) * 0.5625));
-  }
-  .video-credit {
-    font-size: 6px;
-  }
-  .video-heading {
-    height: 25px;
-    font-size: 6px;
   }
   .player-error {
     left: 10px;
     right: 10px;
-    bottom: 365px;
+    bottom: 114px;
     font-size: 10px;
   }
   .player-error a {

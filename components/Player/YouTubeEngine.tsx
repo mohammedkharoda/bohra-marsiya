@@ -81,7 +81,7 @@ export function YouTubeEngine() {
               usePlayer.setState({
                 playing: false,
                 error:
-                  "Tap play in the video to continue. Your browser blocked autoplay.",
+                  "Your browser blocked playback. Tap the bottom play button to continue, or open the original recording.",
               }),
             onError: () =>
               usePlayer.setState({

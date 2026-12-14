@@ -94,7 +94,7 @@ Never invent lyrics or translations. Add publisher-authorized lines to `lyrics`:
 ## Listening behaviour
 
 - The root-layout player persists through client-side page navigation. Play all replaces the queue; individual records support play next, queue and favourites.
-- YouTube IFrame API handles playback; a visible mini player preserves original video access and has an expand control. Authorized direct audio uses HTML5 audio.
+- The interface shows only the bottom audio controls. The YouTube IFrame API remains the playback engine off screen; YouTube still streams the original media rather than a separate MP3. Original-source links remain available in the bottom player and library. Authorized direct audio uses HTML5 audio.
 - Auto-next, previous, seek, volume, shuffle and repeat off/one/all are supported. Unavailable sources show a source link and a readable error.
 - Queue order, selection, favourites, volume, shuffle and repeat are persisted on this browser. Playback never starts automatically after a page reload.
 - Queue rows support desktop drag and drop and accessible up/down buttons for mobile/keyboard.

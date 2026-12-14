@@ -65,8 +65,9 @@ export default function AboutPage() {
           permissions. A recording can become unavailable or vary by region.
           Playback starts after you tap play, and automatic playback may need
           another tap on some browsers. YouTube playback with the screen locked
-          or the browser in the background cannot be guaranteed. The original
-          video remains visible while listening.
+          or the browser in the background cannot be guaranteed. This site
+          presents audio controls while YouTube still streams the original
+          media. Use the source link to open the original recording.
         </p>
         <h2>Words deserve accuracy.</h2>
         <p>

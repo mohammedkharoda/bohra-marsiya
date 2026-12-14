@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import Link from "next/link";
 import {
   Heart,
@@ -12,8 +12,6 @@ import {
   Repeat1,
   Volume2,
   ListMusic,
-  Maximize2,
-  Minimize2,
   ExternalLink,
   X,
   Music2,
@@ -23,8 +21,7 @@ import { tracks, trackById, formatTime } from "@/lib/data";
 import { YouTubeEngine } from "./YouTubeEngine";
 import { AudioEngine } from "./AudioEngine";
 export function BottomPlayer() {
-  const s = usePlayer(),
-    [expanded, setExpanded] = useState(false);
+  const s = usePlayer();
   useEffect(() => {
     void usePlayer.persist.rehydrate();
   }, []);
@@ -109,33 +106,15 @@ export function BottomPlayer() {
           {s.notice}
         </div>
       )}
-      {track && s.activated && (
-        <aside
-          className={`video-dock ${expanded ? "expanded" : ""}`}
-          aria-label="Now playing video"
-        >
-          <div className="video-heading">
-            <span>ORIGINAL RECORDING</span>
-            <button
-              className="icon-button"
-              aria-label={expanded ? "Minimize video" : "Expand video"}
-              onClick={() => setExpanded(!expanded)}
-            >
-              {expanded ? <Minimize2 size={16} /> : <Maximize2 size={16} />}
-            </button>
+      {track &&
+        s.activated &&
+        (track.source === "youtube" ? (
+          <div className="youtube-audio-engine" aria-hidden="true" inert>
+            <YouTubeEngine />
           </div>
-          {track.source === "youtube" ? <YouTubeEngine /> : <AudioEngine />}
-          <a
-            className="video-credit"
-            href={track.sourceLink}
-            target="_blank"
-            rel="noreferrer"
-          >
-            {track.sourceCredit}
-            <ExternalLink size={12} />
-          </a>
-        </aside>
-      )}
+        ) : (
+          <AudioEngine />
+        ))}
       {s.error && (
         <div className="player-error" role="alert">
           <span>{s.error}</span>
@@ -165,8 +144,20 @@ export function BottomPlayer() {
             ) : (
               <strong>A moment for remembrance</strong>
             )}
-            <span>
+            <span className="current-meta">
               {track ? track.reciter : "Choose a recitation to begin"}
+              {track && (
+                <a
+                  className="current-source"
+                  href={track.sourceLink}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Open original recording"
+                  title={track.sourceCredit}
+                >
+                  Source <ExternalLink size={10} />
+                </a>
+              )}
             </span>
           </div>
           {track && (
