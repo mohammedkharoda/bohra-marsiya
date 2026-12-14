@@ -1,5 +1,9 @@
 # Bohra Marsiya
 
+Live website: https://bohra-marsiya.vercel.app
+
+Source code: https://github.com/mohammedkharoda/bohra-marsiya
+
 A Next.js App Router listening library for the Dawoodi Bohra community. TypeScript, Tailwind CSS, Zustand and Fuse.js. No database, accounts, API keys or paid services are required.
 
 ## Run locally
@@ -98,6 +102,8 @@ Never invent lyrics or translations. Add publisher-authorized lines to `lyrics`:
 - YouTube connections begin after a listening action; the UI explains that third-party playback follows YouTube's privacy practices. Google Fonts are loaded externally, with local font fallbacks.
 
 ## Deployment
+
+The production deployment is Ready on Vercel. Automatic Git deployments are pending: the connected Vercel GitHub identity returned a repository access error when linking the new repository. Enable access to `mohammedkharoda/bohra-marsiya` in Vercel's GitHub integration, then connect it in https://vercel.com/bhanusri-s-projects/bohra-marsiya/settings/git. CLI deployments work with the current project link.
 
 Create the `bohra-marsiya` repository on the intended GitHub account, then import it in Vercel. Vercel detects Next.js. No environment variables are required. `main` is the production branch; subsequent pushes redeploy automatically when the Git integration is connected.
 

@@ -14,10 +14,11 @@
 
 ## Pending content and device checks
 
-1. Community review of category/occasion labels and verified individual reciter names.
-2. Add publisher-authorized original lyrics, transliterations and translations; no starter transcript is claimed as verified.
-3. Check playback, auto-next and Media Session on physical Android and iPhone devices, including the browser's background/lock-screen limitations.
-4. Test authorized direct MP3 playback once an approved recording is supplied. The starter catalogue contains only YouTube sources.
+1. Enable Vercel's GitHub integration access to `mohammedkharoda/bohra-marsiya` and connect the repository in the project's Git settings. The site is deployed; automatic push deployments are not connected because Vercel returned a repository access error.
+2. Community review of category/occasion labels and verified individual reciter names.
+3. Add publisher-authorized original lyrics, transliterations and translations; no starter transcript is claimed as verified.
+4. Check playback, auto-next and Media Session on physical Android and iPhone devices, including the browser's background/lock-screen limitations.
+5. Test authorized direct MP3 playback once an approved recording is supplied. The starter catalogue contains only YouTube sources.
 
 ## Validation
 
@@ -29,3 +30,4 @@
 - Source verification: 117/117 public YouTube oEmbed metadata responses returned HTTP 200. This is an availability check, not a promise of playback in every region.
 - Desktop and 390px mobile screenshots inspected; no horizontal overflow in tested mobile pages. Physical-device tests remain pending.
 - Source repository: https://github.com/mohammedkharoda/bohra-marsiya
+- Production deployment: https://bohra-marsiya.vercel.app (Vercel status: Ready).
